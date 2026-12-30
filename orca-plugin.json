@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "block-notes",
   "name": "块笔记",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "边和 AI 聊，边在 Orca 右侧栏写文案、记学习笔记。输入 / 插入内容块，拖动排版，用任务、标签和子页面整理想法。",
   "engines": {
     "orca": ">=1.4.248"
@@ -33,13 +33,19 @@
   },
   "cover": {
     "path": "images/cover.png",
-    "alt": "块笔记 · 边聊 AI，边写文案"
+    "alt": "Orca 左侧打开示例问答文档，右侧用块笔记整理 15 秒旁白、横竖版分镜和拍摄清单。"
   },
   "screenshots": [
     {
       "path": "images/screen.png",
-      "alt": "在侧栏起草文案、用斜杠菜单整理学习笔记，集中查看待办。",
-      "caption": "在侧栏起草文案、用斜杠菜单整理学习笔记，集中查看待办。",
+      "alt": "在右侧分镜课笔记中输入斜杠，打开内容块菜单。",
+      "caption": "记下剪辑课要点，输入 / 插入待办或表格。",
+      "theme": "light"
+    },
+    {
+      "path": "images/tasks.png",
+      "alt": "在任务面板查看两条待办和一条已完成的拍摄任务。",
+      "caption": "切换到任务面板，检查还缺哪段录音。",
       "theme": "light"
     }
   ],
