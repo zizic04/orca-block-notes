@@ -1,0 +1,56 @@
+.bn-grip {
+  position: absolute;
+  right: 100%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  width: 44px;
+  height: 24px;
+  color: var(--muted);
+  user-select: none;
+  -webkit-user-select: none;
+}
+.bn-grip[hidden], .bn-grip-line[hidden] { display: none; }
+.bn-grip button {
+  display: grid;
+  place-items: center;
+  border: none;
+  padding: 0;
+  margin: 0;
+  border-radius: 5px;
+  width: 21px;
+  min-width: 0;
+  height: 24px;
+  background: transparent;
+  color: inherit;
+  opacity: .66;
+  cursor: pointer;
+  touch-action: none;
+}
+.bn-grip button:last-child { cursor: grab; }
+.bn-grip button:is(:hover, :focus-visible) { opacity: 1; background: var(--hover); }
+.bn-grip button:focus-visible { outline: 1px solid var(--accent); }
+.bn-grip svg { width: 16px; height: 16px; pointer-events: none; }
+.bn-moving, .bn-moving .bn-grip button:last-child { cursor: grabbing; }
+.bn-moving .bn-grip button:last-child { background: var(--hover); color: var(--accent); opacity: 1; }
+.bn-grip-line {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  height: 2px;
+  left: -1px;
+  right: 0;
+  margin-top: -1px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+.bn-grip-line::before {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  width: 6px;
+  height: 6px;
+  top: -2px;
+  left: -2px;
+  background: inherit;
+}

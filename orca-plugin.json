@@ -1,0 +1,47 @@
+{
+  "manifestVersion": 2,
+  "id": "block-notes",
+  "name": "块笔记",
+  "version": "1.0.0",
+  "description": "边和 AI 聊，边在 Orca 右侧栏写文案、记学习笔记。输入 / 插入内容块，拖动排版，用任务、标签和子页面整理想法。",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "panels": [
+      {
+        "id": "block-notes",
+        "title": "块笔记",
+        "icon": "book",
+        "entry": "panel/index.html",
+        "ui": "html"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    }
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/zizic04/orca-block-notes",
+  "author": {
+    "name": "zizic04",
+    "url": "https://github.com/zizic04"
+  },
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "块笔记 · 边聊 AI，边写文案"
+  },
+  "screenshots": [
+    {
+      "path": "images/screen.png",
+      "alt": "在侧栏起草文案、用斜杠菜单整理学习笔记，集中查看待办。",
+      "caption": "在侧栏起草文案、用斜杠菜单整理学习笔记，集中查看待办。",
+      "theme": "light"
+    }
+  ],
+  "publisher": "zizic04"
+}
